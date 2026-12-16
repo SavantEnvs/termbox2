@@ -1,0 +1,10 @@
+project: savantenvs/termbox2
+target: terminfo
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/terminfo/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_terminfo
+    libfuzzer: true
+    timeout: 5
